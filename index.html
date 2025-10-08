@@ -10,44 +10,57 @@
     <header>
         <div class="site-branding">
             <div class="logo">
-                <img class="logo-img" src="img/logo.cc623fa569d9e385caae31ad26db34b2.svg" alt="Lilies Food Place Logo" width=" 55px"/>
+                <img class="logo-img" src="img/logo.cc623fa569d9e385caae31ad26db34b2.svg" alt="Lilies Food Place Logo" />
                 <h1 class="logo-header">Lilies</h1>
             </div>
         </div>
         <nav aria-label="Main navigation">
             <ul>
-                <li><a href="#home">Home</a></li>
+                <li><a href="#home" class="active" aria-current="page">Home</a></li>
                 <li><a href="#login">Login</a></li>
+                <li><a class="sign-up-btn" href="#signup">Sign Up</a></li>
             </ul>
-            <button class="sign-up-btn">Sign up</button>
         </nav>
     </header>
 
+    <!--hero section-->
     <main id="home">
         <section class="hero" aria-labelledby="hero-title">
-            <h2 id="hero-title">Welcome to Lilies Food Place</h2>
-            <p>Comfort food made with care. Open daily for breakfast, lunch, and dinner.</p>
-            <a href="#menu" class="cta">See Our Menu</a>
+            <div class="hero-item1">
+                <h2 id="hero-title">Order <span>food</span> anytime,<br>anywhere</h2>
+                <p class="hero-text">Browse from our list of specials to place your order and have food <br>delivered to you in no time. Affordable, tasty and fast!</p>
+                <div class="hero-btn">
+                    <a href="https://play.google.com/store/games"><img src="img/google-play-store.svg" alt="google"></a>
+                    <a href="https://www.apple.com/app-store/"><img src="img/app-store.svg" alt="apple"></a>
+                </div>
+            </div>
+            <div class="hero-item2">
+                <img src="img/bon-vivant.3e80f616349f3b6e9977.jpg" alt="noodles and chopsticks">
+            </div>
         </section>
 
-        <section id="about" aria-labelledby="about-title">
-            <h3 id="about-title">About Us</h3>
-            <p>Family-owned neighborhood eatery serving seasonal dishes and house-made favorites.</p>
-        </section>
-
-        <section id="menu" aria-labelledby="menu-title">
-            <h3 id="menu-title">Sample Menu</h3>
-            <ul>
-                <li>
-                    <strong>Signature Burger</strong> — Angus beef, cheddar, pickles, house sauce
-                </li>
-                <li>
-                    <strong>Garden Bowl</strong> — Seasonal greens, roasted veggies, grain blend (V)
-                </li>
-                <li>
-                    <strong>Classic Pancakes</strong> — Maple syrup, whipped butter
-                </li>
-            </ul>
+        <section id="services" aria-labelledby="service-title">
+            <div class="service" aria-labelledby="service-title">
+                <h2 class="service-header">Special Meals of the day!</h2>
+                <p class="service-text">Check our specials of the day and get discounts on all our meals and swift <br>delivery to what ever location within
+            Ilorin.</p>
+            </div>
+            <div class="service-cards">
+                <div class="cards card1" aria-labelledby="service1-title">
+                    <img src="img/home-pasta.94e70f7801bb73d5e4b1.jpg" alt="pasta">
+                    <h4 id="service1-title">Stir fry Pasta</h4>
+                    <p>Stir fry pasta yada yada yada <br>because of Sesan.</p>
+                </div>
+                <div class="cards card2" aria-labelledby="service2-title">
+                    <img src="img/home-meat-balls.42ff50bbd22453586d69.jpg" alt="meat balls">
+                    <h4 id="service2-title">Meat Balls</h4>
+                    <p>Get our special Meats with a variety of toppings  <br>as it gives you the heaven feeling in your mouth.</p>
+                </div>
+                <div class="cards card3" aria-labelledby="service3-title">
+                    <img src="img/home-burger.21ed2233a5c6548f5e42.jpg" alt="Burger">
+                    <h4 id="service3-title">Burger Meal</h4>
+                    <p>Get our special Burger with vegetables <br>on the go for you and yours.</p>
+                </div>           
         </section>
 
         <section id="contact" aria-labelledby="contact-title">
