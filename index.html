@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>Lilies Food Place</title>
+</head>
+<body>
+    <header>
+        <div class="site-branding">
+            <div class="logo">
+                <img class="logo-img" src="img/logo.cc623fa569d9e385caae31ad26db34b2.svg" alt="Lilies Food Place Logo" width=" 55px"/>
+                <h1 class="logo-header">Lilies</h1>
+            </div>
+        </div>
+        <nav aria-label="Main navigation">
+            <ul>
+                <li><a href="#home">Home</a></li>
+                <li><a href="#login">Login</a></li>
+            </ul>
+            <button class="sign-up-btn">Sign up</button>
+        </nav>
+    </header>
+
+    <main id="home">
+        <section class="hero" aria-labelledby="hero-title">
+            <h2 id="hero-title">Welcome to Lilies Food Place</h2>
+            <p>Comfort food made with care. Open daily for breakfast, lunch, and dinner.</p>
+            <a href="#menu" class="cta">See Our Menu</a>
+        </section>
+
+        <section id="about" aria-labelledby="about-title">
+            <h3 id="about-title">About Us</h3>
+            <p>Family-owned neighborhood eatery serving seasonal dishes and house-made favorites.</p>
+        </section>
+
+        <section id="menu" aria-labelledby="menu-title">
+            <h3 id="menu-title">Sample Menu</h3>
+            <ul>
+                <li>
+                    <strong>Signature Burger</strong> — Angus beef, cheddar, pickles, house sauce
+                </li>
+                <li>
+                    <strong>Garden Bowl</strong> — Seasonal greens, roasted veggies, grain blend (V)
+                </li>
+                <li>
+                    <strong>Classic Pancakes</strong> — Maple syrup, whipped butter
+                </li>
+            </ul>
+        </section>
+
+        <section id="contact" aria-labelledby="contact-title">
+            <h3 id="contact-title">Contact & Reservations</h3>
+            <form action="#" method="post" aria-label="Contact form">
+                <label>
+                    Name
+                    <input type="text" name="name" required />
+                </label>
+                <label>
+                    Email
+                    <input type="email" name="email" required />
+                </label>
+                <label>
+                    Message
+                    <textarea name="message" rows="4"></textarea>
+                </label>
+                <button type="submit">Send</button>
+            </form>
+            <p class="hours">Hours: Mon–Sun 8:00am–8:00pm</p>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; <span id="year"></span> Lilies Food Place — All rights reserved.</p>
+    </footer>
+
+    <script>
+        // small enhancement: current year
+        document.getElementById('year').textContent = new Date().getFullYear();
+    </script>
+</body>
+</html>
