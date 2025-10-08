@@ -137,6 +137,7 @@ nav ul li a.sign-up-btn:focus {
     font-weight: 500;
 }
 /*services section*/
+
 .service{
     display: flex;
     flex-direction: column;
@@ -148,7 +149,8 @@ nav ul li a.sign-up-btn:focus {
     font-size: 49px;
     font-weight: 700;
     font-family: poppins, sans-serif;
-    margin-bottom: 20px;
+    margin: 0;
+    color: var(--btn-bg);
 }
 .service-text{
     font-size: 25.2px;
@@ -156,13 +158,13 @@ nav ul li a.sign-up-btn:focus {
     color: #91a3a3;
     font-family: poppins, sans-serif;
     text-align: center;
-    margin-bottom: 60px;
 }
 .service-cards{
     display: flex;
     flex-direction: row;
     justify-content: space-evenly;
     align-items: center;
+    margin: 3rem 0;
     color: var(--btn-bg);
 }
 .cards{
@@ -176,13 +178,21 @@ nav ul li a.sign-up-btn:focus {
 .cards img{
     width: 250px;
     height: auto;
-    border-radius: 50%;
 }
 .cards h4{
     color: var(--btn-bg);
-    font-size: 37.8px;
+    font-size: 37.4px;
     font-weight: 600;
+    font-stretch: 100
+    ;
     font-family: poppins, sans-serif;
     justify-items: center;
+    text-align: center;
+}
+.cards p{
+    font-size: 21.6px;
+    font-weight: 400;
+    color: var(--text);
+    font-family: poppins, sans-serif;
     text-align: center;
 }
