@@ -60,37 +60,64 @@
                     <img src="img/home-burger.21ed2233a5c6548f5e42.jpg" alt="Burger">
                     <h4 id="service3-title">Burger Meal</h4>
                     <p>Get our special Burger with vegetables on the go for you and yours.</p>
-                </div>           
+                </div>  
+                <!--contact section-->         
         </section>
 
         <section id="contact" aria-labelledby="contact-title">
-            <h3 id="contact-title">Contact & Reservations</h3>
+            <div class="contacts">
+                <h2 id="contact-header">Get notified when we update!</h2>
+                <p class="contact-text">Get notified when we add new items to our specials menu, <br>update our price list of have promos!</p>
+            </div>
+            
             <form action="#" method="post" aria-label="Contact form">
-                <label>
-                    Name
-                    <input type="text" name="name" required />
-                </label>
-                <label>
-                    Email
-                    <input type="email" name="email" required />
-                </label>
-                <label>
-                    Message
-                    <textarea name="message" rows="4"></textarea>
-                </label>
-                <button type="submit">Send</button>
+                    <input type="email" name="email" placeholder="gregphillips@gmail.com" required />
+                
+                <input type="button" name="subscribe" value="Get notified" />
             </form>
-            <p class="hours">Hours: Mon–Sun 8:00am–8:00pm</p>
         </section>
     </main>
 
     <footer>
-        <p>&copy; <span id="year"></span> Lilies Food Place — All rights reserved.</p>
-    </footer>
+        <div class="footer-card">
+            <div class="card1">
+                <h4>Company</h4>
+                <ul>
+                    <li><a href="#">About</a></li>
+                    <li><a href="#">Careers</a></li>
+                    <li><a href="#">Contact Us</a></li>
+                </ul>
+            </div>
+            <div>
+                <h4>Support</h4>
+                <ul>
+                    <li><a href="#">Help Center</a></li>
+                    <li><a href="#">Safety Center</a></li>
+                </ul>
+            </div>
+            <div>
+                <h4>Legal</h4>
+                <ul>
+                    <li><a href="#">Cookies Policy</a></li>
+                    <li><a href="#">Privacy Policy</a></li>
+                    <li><a href="#">Terms of Service</a></li>
+                    <li><a href="#">Terms and Conditions<a><li>
 
-    <script>
-        // small enhancement: current year
-        document.getElementById('year').textContent = new Date().getFullYear();
-    </script>
+                </ul>
+            </div>
+        </div>
+        
+        <div>
+            <h4 class="install"></h4>
+        </div>
+
+        <div class="footer-end">
+            <p>&copy; 2024 Lilies Food Place. All rights reserved.</p>
+            <div class="social-media">
+                <a href="www.instagtram.com"><img src="img/instagram.svg" alt="instagram"></a>
+                <a href="https://x.com"><img src="img/twitter.svg" alt="twitter"></a>
+                <a href="www.youtube.com"><img src="img/youtube.svg" alt="youtube"></a>
+            </div>
+    </footer>
 </body>
 </html>
