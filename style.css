@@ -300,13 +300,31 @@ footer ul li a{
     color: var(--text);
 
 }
+.social-media {
+  margin-top: 10px;
+}
+
+.social-media a {
+  display: inline-block;
+  width: 40px;
+  height: 40px;
+  line-height: 40px;     
+  text-align: center;
+  background-color: #20232c;
+  border-radius: 50%;    
+  margin: 0 8px;
+  color: white;
+  transition: all 0.3s ease;
+}
+
 .social-media a i {
-  color: white;          /* make all icons white */
-  font-size: 24px;       /* keep them consistent in size */
-  margin: 0 8px;         /* space between icons */
+  color: white;          
+  font-size: 24px;       
+  margin: 0 8px;
+  font-size: 18px;        
   transition: color 0.3s ease;
 }
 
 .social-media a i:hover {
-  color: #f1c40f;        /* optional hover color (e.g. gold) */
+  color: #f1c40f;     
 }
