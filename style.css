@@ -300,3 +300,13 @@ footer ul li a{
     color: var(--text);
 
 }
+.social-media a i {
+  color: white;          /* make all icons white */
+  font-size: 24px;       /* keep them consistent in size */
+  margin: 0 8px;         /* space between icons */
+  transition: color 0.3s ease;
+}
+
+.social-media a i:hover {
+  color: #f1c40f;        /* optional hover color (e.g. gold) */
+}
